@@ -1,0 +1,21 @@
+Use Python 3.12. Open this folder in VS Code, then open a terminal.
+
+Windows (Command Prompt):
+    py -3.12 -m venv .venv
+    .venv\Scripts\activate
+
+Mac:
+    python3.12 -m venv .venv
+    source .venv/bin/activate
+
+Install (needs internet):
+    pip install -r requirements.txt
+
+Run the app (the trained model is already here):
+    streamlit run app.py
+
+Run the notebook:
+    pip install matplotlib seaborn ipykernel
+    Open Bank_Marketing_Simple.ipynb, choose the .venv kernel, click Run All.
+
+Do not upload train.csv, test.csv or .venv to GitHub.
